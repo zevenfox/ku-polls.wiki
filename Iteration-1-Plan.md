@@ -9,3 +9,18 @@ A web page application that allows users to view, choose, and vote on poll quest
 3.Display starting date of each questions.
 4.Users can see a summary of votes.
 
+## Milestone
+
+1.Design concept finish before 20 September
+2.Start writing web page when 20 September
+
+## Acceptance Criteria
+
+1.The polls homepage displays the list of available polls.
+2.User can vote on available polls.
+3.User can see the results of voting for each poll's question.
+
+
+
+ 
+
